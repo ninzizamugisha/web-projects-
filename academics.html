@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Subject - Elite School System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo-wrap">
+    <img src="logo.png" class="logo">
+    <span>Elite School System</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="school.html">Schools</a>
+    <a href="login.html" class="login-btn">Portal</a>
+  </div>
+</nav>
+
+<section class="programs" style="padding-top:100px;">
+  <h2>Select Your Subject/Stream</h2>
+  <p>Choose the subject you want to study at <span id="schoolName"></span>:</p>
+
+  <div class="program-grid">
+    <a href="admissions.html" class="program subject-card" data-subject="Science">💻 Science</a>
+    <a href="admissions.html" class="program subject-card" data-subject="Computer Systems & Management">🖥️ Computer Systems & Management</a>
+    <a href="admissions.html" class="program subject-card" data-subject="Stream One">🔹 Stream One</a>
+    <a href="admissions.html" class="program subject-card" data-subject="Stream Two">🔹 Stream Two</a>
+    <a href="admissions.html" class="program subject-card" data-subject="Art">🎨 Art</a>
+    <a href="admissions.html" class="program subject-card" data-subject="Humanities">📚 Humanities</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Elite School System — All Rights Reserved
+</footer>
+
+<script>
+  // Show chosen school
+  document.getElementById('schoolName').textContent = localStorage.getItem('selectedSchool') || '';
+
+  // Store chosen subject
+  const subjectCards = document.querySelectorAll('.subject-card');
+  subjectCards.forEach(card => {
+    card.addEventListener('click', () => {
+      localStorage.setItem('selectedSubject', card.dataset.subject);
+    });
+  });
+</script>
+
+</body>
+</html>

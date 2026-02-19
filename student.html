@@ -1,0 +1,28 @@
+<section class="portal-section">
+  <h2>Welcome, <span id="studentName"></span></h2>
+
+  <h3>Courses & Grades</h3>
+  <div id="gradesList"></div>
+
+  <h3>Grade Chart</h3>
+  <canvas id="gradesChart" width="400" height="200"></canvas>
+
+  <h3>Statistics</h3>
+  <div class="stats">
+    <div class="stat">
+      <h2 id="studentAverage">0</h2>
+      <p>Average Grade</p>
+    </div>
+    <div class="stat">
+      <h2 id="studentRank">0</h2>
+      <p>Class Rank</p>
+    </div>
+  </div>
+
+  <h3>Ranking Visualization</h3>
+  <canvas id="rankChart" width="400" height="100"></canvas>
+</section>
+
+<!-- Add Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="portal.js"></script>

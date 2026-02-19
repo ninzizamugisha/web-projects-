@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissions - Elite School System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo-wrap">
+    <img src="logo.png" class="logo">
+    <span>Elite School System</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="school.html">Schools</a>
+    <a href="login.html" class="login-btn">Portal</a>
+  </div>
+</nav>
+
+<section class="programs" style="padding-top:100px;">
+  <h2>Admissions Form</h2>
+
+  <form action="successful.html">
+    <input type="text" name="school" id="school" placeholder="Selected School" readonly>
+    <input type="text" name="subject" id="subject" placeholder="Selected Subject" readonly>
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <button type="submit" class="hero-btn">Submit Application</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Elite School System — All Rights Reserved
+</footer>
+
+<script>
+  document.getElementById('school').value = localStorage.getItem('selectedSchool') || '';
+  document.getElementById('subject').value = localStorage.getItem('selectedSubject') || '';
+</script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select School - Elite School System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo-wrap">
+    <img src="logo.png" class="logo">
+    <span>Elite School System</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="login.html" class="login-btn">Portal</a>
+  </div>
+</nav>
+
+<section class="programs" style="padding-top:100px;">
+  <h2>Select Your School</h2>
+  <p>Choose a preffered school to continue your application:</p>
+
+  <div class="program-grid">
+
+    <a href="academics.html" class="program school-card" data-school="Lycee de Kigali">Lycee de Kigali</a>
+    <a href="academics.html" class="program school-card" data-school="FAWE Girls’ School, Kigali">FAWE Girls’ School, Kigali</a>
+    <a href="academics.html" class="program school-card" data-school="Kagarama Secondary School">Kagarama Secondary School</a>
+    <a href="academics.html" class="program school-card" data-school="Riviera High School">Riviera High School</a>
+    <a href="academics.html" class="program school-card" data-school="International School of Kigali">International School of Kigali</a>
+    <a href="academics.html" class="program school-card" data-school="Groupe Scolaire Marie Reine Rwaza">Groupe Scolaire Marie Reine Rwaza</a>
+    <a href="academics.html" class="program school-card" data-school="Rusumo High School">Rusumo High School</a>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Elite School System — All Rights Reserved
+</footer>
+
+<script>
+  const schoolCards = document.querySelectorAll('.school-card');
+  schoolCards.forEach(card => {
+    card.addEventListener('click', () => {
+      localStorage.setItem('selectedSchool', card.dataset.school);
+    });
+  });
+</script>
+
+</body>
+</html>
